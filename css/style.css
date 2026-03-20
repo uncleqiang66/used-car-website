@@ -351,14 +351,14 @@ img {
     background-position: center;
 }
 
-/* 星越L长风版图片 - 使用Unsplash免费图片 (银色SUV侧面) */
+/* 星越L长风版图片 - 使用Unsplash免费图片 (白色SUV) */
 .car-xingyue-cf::before {
-    background-image: url('https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=400&fit=crop');
+    background-image: url('https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=400&fit=crop');
 }
 
-/* 星越L东方曜版图片 - 使用Unsplash免费图片 (深色SUV正面) */
+/* 星越L东方曜版图片 - 使用Unsplash免费图片 (深色SUV) */
 .car-xingyue-dy::before {
-    background-image: url('https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=400&fit=crop');
+    background-image: url('https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?w=400&fit=crop');
 }
 
 /* 占位图片 */
@@ -496,12 +496,12 @@ img {
 
 /* 产品页星越L长风版 */
 .products-list .car-xingyue-cf::before {
-    background-image: url('https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=600&fit=crop');
+    background-image: url('https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=600&fit=crop');
 }
 
 /* 产品页星越L东方曜版 */
 .products-list .car-xingyue-dy::before {
-    background-image: url('https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=600&fit=crop');
+    background-image: url('https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?w=600&fit=crop');
 }
 
 /* 产品页占位图 */
