@@ -158,8 +158,8 @@ img {
 }
 
 .logo-icon {
-    width: 36px;
-    height: 36px;
+    width: 48px;
+    height: 48px;
     background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
     border-radius: var(--radius-md);
     display: flex;
@@ -167,6 +167,17 @@ img {
     justify-content: center;
     color: white;
     font-size: 18px;
+    overflow: hidden;
+}
+
+.logo-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.logo-g-class {
+    background: url('https://images.pexels.com/photos/136872/pexels-photo-136872.jpeg?auto=compress&cs=tinysrgb&w=200') center/cover no-repeat;
 }
 
 .nav-menu {
@@ -321,9 +332,34 @@ img {
 }
 
 .car-image::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-size: cover;
+    background-position: center;
+}
+
+/* 星越L长风版图片 - 使用Pexels免费图片 */
+.car-xingyue-cf::before {
+    background-image: url('https://images.pexels.com/photos/170811/pexels-photo-170811.jpeg?auto=compress&cs=tinysrgb&w=400');
+}
+
+/* 星越L东方曜版图片 - 使用Pexels免费图片 */
+.car-xingyue-dy::before {
+    background-image: url('https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg?auto=compress&cs=tinysrgb&w=400');
+}
+
+/* 占位图片 */
+.car-placeholder::before {
     content: '🚗';
     font-size: 48px;
     opacity: 0.8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .car-info h3 {
@@ -439,6 +475,28 @@ img {
 }
 
 .product-image::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-size: cover;
+    background-position: center;
+}
+
+/* 产品页星越L长风版 */
+.products-list .car-xingyue-cf::before {
+    background-image: url('https://images.pexels.com/photos/170811/pexels-photo-170811.jpeg?auto=compress&cs=tinysrgb&w=600');
+}
+
+/* 产品页星越L东方曜版 */
+.products-list .car-xingyue-dy::before {
+    background-image: url('https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg?auto=compress&cs=tinysrgb&w=600');
+}
+
+/* 产品页占位图 */
+.products-list .car-placeholder::before {
     content: '🚙';
     position: absolute;
     top: 50%;
@@ -446,6 +504,7 @@ img {
     transform: translate(-50%, -50%);
     font-size: 80px;
     opacity: 0.3;
+    background-image: none;
 }
 
 .product-content {
