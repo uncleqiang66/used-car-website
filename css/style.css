@@ -234,7 +234,7 @@ img {
 }
 
 .logo-g-class {
-    background: url('../images/logo.png') center/cover no-repeat;
+    background: url('https://images.unsplash.com/photo-1563720223185-11003d516935?w=200&h=200&fit=crop') center/cover no-repeat;
 }
 
 .nav-menu {
@@ -432,16 +432,16 @@ img {
     background-position: center;
 }
 
-/* 星越L长风版图片 - 使用本地图片 */
+/* 星越L长风版图片 - 白色SUV (Unsplash免费图片) */
 .car-xingyue-cf::before {
-    background-image: url('../images/xingyue-cf.jpg');
+    background-image: url('https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=600&fit=crop');
     background-size: cover;
     background-position: center;
 }
 
-/* 星越L东方曜版图片 - 使用本地图片 */
+/* 星越L东方曜版图片 - 深色SUV (Unsplash免费图片) */
 .car-xingyue-dy::before {
-    background-image: url('../images/xingyue-dy.jpg');
+    background-image: url('https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=600&fit=crop');
     background-size: cover;
     background-position: center;
 }
@@ -586,12 +586,12 @@ img {
 
 /* 产品页星越L长风版 */
 .products-list .car-xingyue-cf::before {
-    background-image: url('../images/xingyue-cf.jpg');
+    background-image: url('https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=800&fit=crop');
 }
 
 /* 产品页星越L东方曜版 */
 .products-list .car-xingyue-dy::before {
-    background-image: url('../images/xingyue-dy.jpg');
+    background-image: url('https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=800&fit=crop');
 }
 
 /* 产品页占位图 */
