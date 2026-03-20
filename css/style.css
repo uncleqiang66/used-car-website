@@ -209,6 +209,15 @@ img {
     border-radius: 2px;
 }
 
+/* 导航栏按钮样式 - 确保文字为白色 */
+.nav-menu .btn {
+    color: white !important;
+}
+
+.nav-menu .btn:hover {
+    color: white !important;
+}
+
 .nav-toggle {
     display: none;
     flex-direction: column;
