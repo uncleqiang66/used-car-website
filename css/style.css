@@ -2,29 +2,37 @@
    星驰二手车 - 科技风企业官网样式
    ======================================== */
 
-/* CSS 变量定义 */
+/* CSS 变量定义 - 科技风配色 */
 :root {
-    --primary-color: #60a5fa;
-    --primary-dark: #3b82f6;
-    --primary-light: #93c5fd;
-    --secondary-color: #38bdf8;
-    --accent-color: #22d3ee;
-    --text-primary: #1e293b;
-    --text-secondary: #64748b;
-    --text-light: #94a3b8;
+    /* 科技蓝主色调 */
+    --primary-color: #00d4ff;
+    --primary-dark: #0099cc;
+    --primary-light: #66e5ff;
+    --secondary-color: #7000ff;
+    --accent-color: #00f5d4;
+    
+    /* 深色科技背景 */
+    --text-primary: #0a0a0f;
+    --text-secondary: #4a5568;
+    --text-light: #718096;
     --bg-primary: #ffffff;
-    --bg-secondary: #f8fafc;
-    --bg-dark: #0f172a;
-    --border-color: #e2e8f0;
-    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
-    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
-    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
-    --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
-    --radius-sm: 6px;
-    --radius-md: 10px;
-    --radius-lg: 16px;
-    --radius-xl: 24px;
-    --transition: all 0.3s ease;
+    --bg-secondary: #f7fafc;
+    --bg-dark: #0a0a0f;
+    --border-color: rgba(0, 212, 255, 0.2);
+    
+    /* 科技感阴影 */
+    --shadow-sm: 0 2px 8px rgba(0, 212, 255, 0.1);
+    --shadow-md: 0 4px 20px rgba(0, 212, 255, 0.15), 0 0 40px rgba(0, 212, 255, 0.05);
+    --shadow-lg: 0 8px 30px rgba(0, 212, 255, 0.2), 0 0 60px rgba(112, 0, 255, 0.1);
+    --shadow-xl: 0 12px 40px rgba(0, 212, 255, 0.25), 0 0 80px rgba(112, 0, 255, 0.15);
+    --shadow-glow: 0 0 20px rgba(0, 212, 255, 0.5), 0 0 40px rgba(0, 212, 255, 0.3);
+    
+    /* 圆角 */
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 20px;
+    --radius-xl: 28px;
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 /* 重置样式 */
@@ -87,9 +95,32 @@ img {
 }
 
 .btn-primary {
-    background: linear-gradient(135deg, #60a5fa 0%, #3b82f6 50%, #2563eb 100%);
+    background: linear-gradient(135deg, #00d4ff 0%, #0099cc 50%, #7000ff 100%);
     color: white;
-    box-shadow: 0 4px 14px 0 rgba(59, 130, 246, 0.39);
+    box-shadow: 0 0 20px rgba(0, 212, 255, 0.4), 0 0 40px rgba(112, 0, 255, 0.2);
+    border: 1px solid rgba(0, 212, 255, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-primary::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+    transition: left 0.5s;
+}
+
+.btn-primary:hover::before {
+    left: 100%;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 30px rgba(0, 212, 255, 0.6), 0 0 60px rgba(112, 0, 255, 0.3);
 }
 
 .btn-primary:hover {
@@ -98,9 +129,16 @@ img {
 }
 
 .btn-secondary {
-    background: var(--bg-secondary);
-    color: var(--primary-color);
-    border: 1px solid var(--border-color);
+    background: rgba(0, 212, 255, 0.1);
+    color: #00d4ff;
+    border: 1px solid rgba(0, 212, 255, 0.3);
+    backdrop-filter: blur(10px);
+}
+
+.btn-secondary:hover {
+    background: rgba(0, 212, 255, 0.2);
+    border-color: rgba(0, 212, 255, 0.5);
+    box-shadow: 0 0 20px rgba(0, 212, 255, 0.3);
 }
 
 .btn-secondary:hover {
@@ -112,7 +150,14 @@ img {
 .btn-outline {
     background: transparent;
     color: white;
-    border: 2px solid rgba(255, 255, 255, 0.3);
+    border: 2px solid rgba(0, 212, 255, 0.5);
+    box-shadow: 0 0 10px rgba(0, 212, 255, 0.2);
+}
+
+.btn-outline:hover {
+    background: rgba(0, 212, 255, 0.1);
+    border-color: #00d4ff;
+    box-shadow: 0 0 20px rgba(0, 212, 255, 0.4);
 }
 
 .btn-outline:hover {
@@ -135,10 +180,21 @@ img {
     left: 0;
     right: 0;
     z-index: 1000;
-    background: rgba(255, 255, 255, 0.95);
-    backdrop-filter: blur(10px);
-    border-bottom: 1px solid var(--border-color);
+    background: rgba(10, 10, 15, 0.85);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(0, 212, 255, 0.2);
     transition: var(--transition);
+}
+
+.navbar::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(90deg, transparent, rgba(0, 212, 255, 0.05), transparent);
+    pointer-events: none;
 }
 
 .navbar .container {
@@ -154,7 +210,8 @@ img {
     gap: 10px;
     font-size: 20px;
     font-weight: 700;
-    color: var(--text-primary);
+    color: white;
+    text-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
 }
 
 .logo-icon {
@@ -189,8 +246,13 @@ img {
 .nav-menu a {
     font-size: 15px;
     font-weight: 500;
-    color: var(--text-secondary);
+    color: rgba(255, 255, 255, 0.8);
     position: relative;
+}
+
+.nav-menu a:hover {
+    color: #00d4ff;
+    text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
 }
 
 .nav-menu a:hover,
@@ -244,8 +306,24 @@ img {
     display: flex;
     align-items: center;
     padding: 100px 0 60px;
-    background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 50%, #0c4a6e 100%);
+    background: 
+        radial-gradient(ellipse at 20% 80%, rgba(0, 212, 255, 0.15) 0%, transparent 50%),
+        radial-gradient(ellipse at 80% 20%, rgba(112, 0, 255, 0.1) 0%, transparent 50%),
+        linear-gradient(135deg, #0a0a0f 0%, #0f172a 30%, #1a1a2e 60%, #0a0a0f 100%);
     overflow: hidden;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        repeating-linear-gradient(90deg, transparent, transparent 50px, rgba(0, 212, 255, 0.03) 50px, rgba(0, 212, 255, 0.03) 51px),
+        repeating-linear-gradient(0deg, transparent, transparent 50px, rgba(0, 212, 255, 0.03) 50px, rgba(0, 212, 255, 0.03) 51px);
+    pointer-events: none;
 }
 
 .hero-bg {
@@ -280,10 +358,11 @@ img {
 }
 
 .hero-title .highlight {
-    background: linear-gradient(135deg, var(--primary-light) 0%, var(--accent-color) 100%);
+    background: linear-gradient(135deg, #00d4ff 0%, #00f5d4 50%, #7000ff 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
+    text-shadow: 0 0 30px rgba(0, 212, 255, 0.3);
 }
 
 .hero-subtitle {
@@ -311,18 +390,20 @@ img {
 }
 
 .car-card {
-    background: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(0, 212, 255, 0.05);
+    border: 1px solid rgba(0, 212, 255, 0.2);
     border-radius: var(--radius-lg);
     padding: 20px;
-    backdrop-filter: blur(10px);
+    backdrop-filter: blur(20px);
     transition: var(--transition);
+    box-shadow: 0 0 20px rgba(0, 212, 255, 0.1);
 }
 
 .car-card:hover {
     transform: translateY(-5px);
-    background: rgba(255, 255, 255, 0.1);
-    border-color: rgba(255, 255, 255, 0.2);
+    background: rgba(0, 212, 255, 0.1);
+    border-color: rgba(0, 212, 255, 0.4);
+    box-shadow: 0 0 30px rgba(0, 212, 255, 0.3), 0 0 60px rgba(112, 0, 255, 0.1);
 }
 
 .car-image {
@@ -412,30 +493,33 @@ img {
 }
 
 .feature-card {
-    background: white;
+    background: rgba(255, 255, 255, 0.9);
     padding: 40px 30px;
     border-radius: var(--radius-lg);
     text-align: center;
     box-shadow: var(--shadow-md);
     transition: var(--transition);
-    border: 1px solid var(--border-color);
+    border: 1px solid rgba(0, 212, 255, 0.2);
+    backdrop-filter: blur(10px);
 }
 
 .feature-card:hover {
     transform: translateY(-5px);
     box-shadow: var(--shadow-xl);
+    border-color: rgba(0, 212, 255, 0.4);
 }
 
 .feature-icon {
     width: 64px;
     height: 64px;
-    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    background: linear-gradient(135deg, #00d4ff 0%, #7000ff 100%);
     border-radius: var(--radius-md);
     display: flex;
     align-items: center;
     justify-content: center;
     margin: 0 auto 24px;
     font-size: 28px;
+    box-shadow: 0 0 20px rgba(0, 212, 255, 0.4);
 }
 
 .feature-card h3 {
@@ -466,17 +550,19 @@ img {
 }
 
 .product-card {
-    background: white;
+    background: rgba(255, 255, 255, 0.95);
     border-radius: var(--radius-lg);
     overflow: hidden;
     box-shadow: var(--shadow-md);
     transition: var(--transition);
-    border: 1px solid var(--border-color);
+    border: 1px solid rgba(0, 212, 255, 0.2);
+    backdrop-filter: blur(10px);
 }
 
 .product-card:hover {
     transform: translateY(-8px);
     box-shadow: var(--shadow-xl);
+    border-color: rgba(0, 212, 255, 0.4);
 }
 
 .product-image {
@@ -555,9 +641,10 @@ img {
 }
 
 .tag-hot {
-    background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+    background: linear-gradient(135deg, #00d4ff 0%, #7000ff 100%);
     color: white;
     border-color: transparent;
+    box-shadow: 0 0 10px rgba(0, 212, 255, 0.4);
 }
 
 .product-footer {
@@ -591,9 +678,14 @@ img {
    ======================================== */
 .cta-section {
     padding: 100px 0;
-    background: linear-gradient(135deg, #60a5fa 0%, #3b82f6 50%, #2563eb 100%);
+    background: 
+        radial-gradient(ellipse at 30% 50%, rgba(112, 0, 255, 0.2) 0%, transparent 50%),
+        radial-gradient(ellipse at 70% 50%, rgba(0, 212, 255, 0.2) 0%, transparent 50%),
+        linear-gradient(135deg, #0a0a0f 0%, #0f172a 50%, #1a1a2e 100%);
     position: relative;
     overflow: hidden;
+    border-top: 1px solid rgba(0, 212, 255, 0.2);
+    border-bottom: 1px solid rgba(0, 212, 255, 0.2);
 }
 
 .cta-section::before {
@@ -636,9 +728,10 @@ img {
    页脚
    ======================================== */
 .footer {
-    background: var(--bg-dark);
+    background: linear-gradient(180deg, #0a0a0f 0%, #0f172a 100%);
     color: white;
     padding: 60px 0 30px;
+    border-top: 1px solid rgba(0, 212, 255, 0.2);
 }
 
 .footer-content {
@@ -796,10 +889,12 @@ img {
 
 .contact-form-wrapper,
 .contact-info-wrapper {
-    background: white;
+    background: rgba(255, 255, 255, 0.95);
     padding: 40px;
     border-radius: var(--radius-lg);
     box-shadow: var(--shadow-md);
+    border: 1px solid rgba(0, 212, 255, 0.2);
+    backdrop-filter: blur(10px);
 }
 
 .contact-form-wrapper h2,
@@ -940,13 +1035,14 @@ img {
 .info-icon {
     width: 48px;
     height: 48px;
-    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    background: linear-gradient(135deg, #00d4ff 0%, #7000ff 100%);
     border-radius: var(--radius-md);
     display: flex;
     align-items: center;
     justify-content: center;
     font-size: 20px;
     flex-shrink: 0;
+    box-shadow: 0 0 15px rgba(0, 212, 255, 0.4);
 }
 
 .info-content h4 {
