@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>产品中心 - 星驰二手车</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">◆</span>
+                <span class="logo-text">星驰二手车</span>
+            </a>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="products.html" class="active">产品中心</a></li>
+                <li><a href="contact.html">联系我们</a></li>
+                <li><a href="contact.html" class="btn btn-primary">立即咨询</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 页面标题 -->
+    <section class="page-header">
+        <div class="container">
+            <h1>产品中心</h1>
+            <p>精选优质二手车，品质有保障</p>
+        </div>
+    </section>
+
+    <!-- 筛选栏 -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-bar">
+                <div class="filter-group">
+                    <label>品牌：</label>
+                    <select id="brandFilter">
+                        <option value="all">全部品牌</option>
+                        <option value="geely">吉利汽车</option>
+                        <option value="other">其他品牌</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>价格：</label>
+                    <select id="priceFilter">
+                        <option value="all">全部价格</option>
+                        <option value="10-15">10-15万</option>
+                        <option value="15-20">15-20万</option>
+                        <option value="20+">20万以上</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>车型：</label>
+                    <select id="typeFilter">
+                        <option value="all">全部车型</option>
+                        <option value="suv">SUV</option>
+                        <option value="sedan">轿车</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 产品列表 -->
+    <section class="products-list">
+        <div class="container">
+            <div class="products-grid" id="productsGrid">
+                <!-- 产品卡片 1 -->
+                <div class="product-card" data-brand="geely" data-price="10-15" data-type="suv">
+                    <div class="product-image car-xingyue-cf"></div>
+                    <div class="product-content">
+                        <h3>吉利星越L 2025 长风版</h3>
+                        <p class="product-desc">2.0T涡轮增压发动机，7速双离合变速箱，智能四驱系统，全景天窗</p>
+                        <div class="product-specs">
+                            <span class="spec">2024年上牌</span>
+                            <span class="spec">1.2万公里</span>
+                            <span class="spec">国六排放</span>
+                        </div>
+                        <div class="product-tags">
+                            <span class="tag">准新车</span>
+                            <span class="tag">低里程</span>
+                            <span class="tag tag-hot">热销</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="price-info">
+                                <span class="product-price">¥ 13.98万</span>
+                                <span class="original-price">新车：¥ 15.52万</span>
+                            </div>
+                            <a href="contact.html" class="btn btn-primary">咨询底价</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 产品卡片 2 -->
+                <div class="product-card" data-brand="geely" data-price="15-20" data-type="suv">
+                    <div class="product-image car-xingyue-dy"></div>
+                    <div class="product-content">
+                        <h3>吉利星越L 2025 东方曜版</h3>
+                        <p class="product-desc">2.0T高功率发动机，8AT变速箱，L2级智能驾驶辅助，BOSE音响</p>
+                        <div class="product-specs">
+                            <span class="spec">2024年上牌</span>
+                            <span class="spec">0.8万公里</span>
+                            <span class="spec">国六排放</span>
+                        </div>
+                        <div class="product-tags">
+                            <span class="tag">旗舰版</span>
+                            <span class="tag">顶配</span>
+                            <span class="tag tag-hot">热销</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="price-info">
+                                <span class="product-price">¥ 15.68万</span>
+                                <span class="original-price">新车：¥ 17.58万</span>
+                            </div>
+                            <a href="contact.html" class="btn btn-primary">咨询底价</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 产品卡片 3 -->
+                <div class="product-card" data-brand="geely" data-price="10-15" data-type="suv">
+                    <div class="product-image car-placeholder"></div>
+                    <div class="product-content">
+                        <h3>吉利星越L 2024 智尊版</h3>
+                        <p class="product-desc">2.0T发动机，7DCT变速箱，360度全景影像，电动尾门</p>
+                        <div class="product-specs">
+                            <span class="spec">2023年上牌</span>
+                            <span class="spec">2.5万公里</span>
+                            <span class="spec">国六排放</span>
+                        </div>
+                        <div class="product-tags">
+                            <span class="tag">高性价比</span>
+                            <span class="tag">配置丰富</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="price-info">
+                                <span class="product-price">¥ 12.58万</span>
+                                <span class="original-price">新车：¥ 14.52万</span>
+                            </div>
+                            <a href="contact.html" class="btn btn-primary">咨询底价</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 产品卡片 4 -->
+                <div class="product-card" data-brand="geely" data-price="15-20" data-type="suv">
+                    <div class="product-image car-placeholder"></div>
+                    <div class="product-content">
+                        <h3>吉利星越L 2024 旗舰版</h3>
+                        <p class="product-desc">2.0T高功率发动机，8AT变速箱，HUD抬头显示，座椅通风加热</p>
+                        <div class="product-specs">
+                            <span class="spec">2023年上牌</span>
+                            <span class="spec">1.8万公里</span>
+                            <span class="spec">国六排放</span>
+                        </div>
+                        <div class="product-tags">
+                            <span class="tag">准新车</span>
+                            <span class="tag">豪华配置</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="price-info">
+                                <span class="product-price">¥ 14.88万</span>
+                                <span class="original-price">新车：¥ 16.82万</span>
+                            </div>
+                            <a href="contact.html" class="btn btn-primary">咨询底价</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 更多产品占位 -->
+                <div class="product-card coming-soon" data-brand="other" data-price="all" data-type="all">
+                    <div class="product-image car-placeholder"></div>
+                    <div class="product-content">
+                        <h3>更多车型即将上架</h3>
+                        <p class="product-desc">我们正在精心筛选更多优质车源，敬请期待...</p>
+                        <div class="product-tags">
+                            <span class="tag">持续更新</span>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">敬请期待</span>
+                            <a href="contact.html" class="btn btn-secondary">预约通知</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA 区域 -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>没找到心仪的车型？</h2>
+                <p>告诉我们您的需求，我们为您精准匹配</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary btn-large">定制寻车</a>
+                    <a href="tel:400-888-8888" class="btn btn-outline btn-large">电话咨询</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon">◆</span>
+                        <span class="logo-text">星驰二手车</span>
+                    </a>
+                    <p>专业 · 诚信 · 品质</p>
+                </div>
+                <div class="footer-links">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="products.html">产品中心</a></li>
+                        <li><a href="contact.html">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>联系方式</h4>
+                    <p>电话：400-888-8888</p>
+                    <p>地址：XX市XX区XX路XX号</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 星驰二手车. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

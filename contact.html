@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>联系我们 - 星驰二手车</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">◆</span>
+                <span class="logo-text">星驰二手车</span>
+            </a>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="products.html">产品中心</a></li>
+                <li><a href="contact.html" class="active">联系我们</a></li>
+                <li><a href="contact.html" class="btn btn-primary">立即咨询</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 页面标题 -->
+    <section class="page-header">
+        <div class="container">
+            <h1>联系我们</h1>
+            <p>期待与您的沟通，为您提供专业服务</p>
+        </div>
+    </section>
+
+    <!-- 联系内容 -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- 联系表单 -->
+                <div class="contact-form-wrapper">
+                    <h2>预约咨询</h2>
+                    <p class="form-desc">填写以下信息，我们的购车顾问将在24小时内与您联系</p>
+                    
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">姓名 <span class="required">*</span></label>
+                            <input type="text" id="name" name="name" placeholder="请输入您的姓名" required>
+                            <span class="error-message" id="nameError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">电话 <span class="required">*</span></label>
+                            <input type="tel" id="phone" name="phone" placeholder="请输入您的手机号码" required>
+                            <span class="error-message" id="phoneError"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="company">公司名称</label>
+                            <input type="text" id="company" name="company" placeholder="请输入您的公司名称（选填）">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="interest">意向车型</label>
+                            <select id="interest" name="interest">
+                                <option value="">请选择意向车型</option>
+                                <option value="xingyue-cf">吉利星越L 2025 长风版</option>
+                                <option value="xingyue-dy">吉利星越L 2025 东方曜版</option>
+                                <option value="xingyue-2024">吉利星越L 2024款</option>
+                                <option value="other">其他车型</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="budget">购车预算</label>
+                            <select id="budget" name="budget">
+                                <option value="">请选择预算范围</option>
+                                <option value="10-15">10-15万</option>
+                                <option value="15-20">15-20万</option>
+                                <option value="20-30">20-30万</option>
+                                <option value="30+">30万以上</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">留言备注</label>
+                            <textarea id="message" name="message" rows="4" placeholder="请描述您的需求或问题（选填）"></textarea>
+                        </div>
+
+                        <div class="form-group form-checkbox">
+                            <input type="checkbox" id="agree" name="agree" required>
+                            <label for="agree">我已阅读并同意 <a href="#">隐私政策</a> 和 <a href="#">服务条款</a></label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-large btn-submit">
+                            <span class="btn-text">提交咨询</span>
+                            <span class="btn-loading" style="display: none;">提交中...</span>
+                        </button>
+                    </form>
+
+                    <!-- 提交成功提示 -->
+                    <div id="successMessage" class="success-message" style="display: none;">
+                        <div class="success-icon">✓</div>
+                        <h3>提交成功！</h3>
+                        <p>感谢您的咨询，我们的购车顾问将在24小时内与您联系。</p>
+                        <button class="btn btn-secondary" onclick="resetForm()">继续咨询</button>
+                    </div>
+                </div>
+
+                <!-- 联系信息 -->
+                <div class="contact-info-wrapper">
+                    <h2>联系方式</h2>
+                    
+                    <div class="contact-info-list">
+                        <div class="contact-info-item">
+                            <div class="info-icon">📞</div>
+                            <div class="info-content">
+                                <h4>电话咨询</h4>
+                                <p class="info-value">400-888-8888</p>
+                                <p class="info-note">周一至周日 9:00-21:00</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="info-icon">📍</div>
+                            <div class="info-content">
+                                <h4>展厅地址</h4>
+                                <p class="info-value">XX市XX区XX路XX号</p>
+                                <p class="info-note">星驰二手车交易中心</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="info-icon">✉️</div>
+                            <div class="info-content">
+                                <h4>电子邮箱</h4>
+                                <p class="info-value">contact@xingchi.com</p>
+                                <p class="info-note">工作日24小时内回复</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="info-icon">💬</div>
+                            <div class="info-content">
+                                <h4>微信咨询</h4>
+                                <p class="info-value">扫码添加客服微信</p>
+                                <p class="info-note">实时在线解答</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 服务承诺 -->
+                    <div class="service-promise">
+                        <h3>我们的服务承诺</h3>
+                        <ul class="promise-list">
+                            <li><span class="check">✓</span> 24小时内响应咨询</li>
+                            <li><span class="check">✓</span> 专业购车顾问一对一服务</li>
+                            <li><span class="check">✓</span> 免费车辆检测评估</li>
+                            <li><span class="check">✓</span> 透明价格，无隐藏费用</li>
+                            <li><span class="check">✓</span> 7天无理由退换保障</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 地图区域（占位） -->
+    <section class="map-section">
+        <div class="map-placeholder">
+            <div class="map-content">
+                <h3>展厅位置</h3>
+                <p>XX市XX区XX路XX号 星驰二手车交易中心</p>
+                <p class="map-note">（此处可嵌入百度地图/高德地图）</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon">◆</span>
+                        <span class="logo-text">星驰二手车</span>
+                    </a>
+                    <p>专业 · 诚信 · 品质</p>
+                </div>
+                <div class="footer-links">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="products.html">产品中心</a></li>
+                        <li><a href="contact.html">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>联系方式</h4>
+                    <p>电话：400-888-8888</p>
+                    <p>地址：XX市XX区XX路XX号</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 星驰二手车. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
