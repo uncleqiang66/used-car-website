@@ -180,21 +180,10 @@ img {
     left: 0;
     right: 0;
     z-index: 1000;
-    background: rgba(10, 10, 15, 0.85);
+    background: rgba(255, 255, 255, 0.95);
     backdrop-filter: blur(20px);
     border-bottom: 1px solid rgba(0, 212, 255, 0.2);
     transition: var(--transition);
-}
-
-.navbar::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    background: linear-gradient(90deg, transparent, rgba(0, 212, 255, 0.05), transparent);
-    pointer-events: none;
 }
 
 .navbar .container {
@@ -206,17 +195,18 @@ img {
 
 .logo {
     display: flex;
+    flex-direction: column;
     align-items: center;
-    gap: 10px;
-    font-size: 20px;
-    font-weight: 700;
-    color: white;
-    text-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
+    gap: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-primary);
+    line-height: 1.2;
 }
 
 .logo-icon {
-    width: 48px;
-    height: 48px;
+    width: 40px;
+    height: 40px;
     background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
     border-radius: var(--radius-md);
     display: flex;
@@ -225,6 +215,7 @@ img {
     color: white;
     font-size: 18px;
     overflow: hidden;
+    box-shadow: 0 0 15px rgba(0, 212, 255, 0.4);
 }
 
 .logo-icon img {
@@ -246,13 +237,12 @@ img {
 .nav-menu a {
     font-size: 15px;
     font-weight: 500;
-    color: rgba(255, 255, 255, 0.8);
+    color: var(--text-secondary);
     position: relative;
 }
 
 .nav-menu a:hover {
-    color: #00d4ff;
-    text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+    color: var(--primary-color);
 }
 
 .nav-menu a:hover,
